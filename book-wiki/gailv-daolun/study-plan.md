@@ -8,7 +8,7 @@
 - **Recommended Tracks**:
   - **全本精读**：Ch1 $\to$ Ch2 $\to$ Ch3 $\to$ Ch4 $\to$ Ch5 $\to$ Ch6 $\to$ Ch7 $\to$ Ch8 $\to$ Ch9
   - **MIT 路线 A（偏向机器学习与统计推断）**：Ch1–3 $\to$ 4.2 & 4.3 $\to$ Ch5 $\to$ Ch8–9
-  - **MIT 路线 B（偏向排队论与随机过程）**：Ch1–3 $\to$ Ch4（选读）$\to$ Ch5 $\to$ Ch6–7
+  - **MIT 路线 B（偏向排队论与随机过程）**：Ch1–3 $\to$ Ch4（选读） $\to$ Ch5 $\to$ Ch6–7
 - **Started**: 2026-12-26
 
 ## Chapter Plan
@@ -23,7 +23,7 @@
 | 6 | 伯努利过程和泊松过程 | P.249–P.283 | 无记忆离散/连续随机到达流的间隔、分裂合并与随机插入悖论背后的规律是什么？ | Ingested | Untested | 2026-12-26 |
 | 7 | 马尔可夫链 | P.284–P.339 | 有限状态一步依赖系统如何做拓扑分类、稳态求解、吸收/首访分析与连续时间推广？ | Ingested | Untested | 2026-12-26 |
 | 8 | 贝叶斯统计推断 | P.340–P.380 | 将参数视作随机变量后，如何借后验分布构建 MAP、LMS 与 LLMS 三大估计决策体系？ | Ingested | Untested | 2026-12-26 |
-| 9 | 经典统计推断 | P.381–P.432 | 将参数视作未知常数后，如何系统实施 MLE、置信区间/$t$ 分布、回归与 LRT/显著性/卡方检验？ | Ingested | Untested | 2026-12-26 |
+| 9 | 经典统计推断 | P.381–P.432 | 将参数视作未知常数后，如何系统实施 MLE、置信区间/ $t$ 分布、回归与 LRT/显著性/卡方检验？ | Ingested | Untested | 2026-12-26 |
 
 ### Status Legend
 - `Not Started` — 尚未开始

@@ -28,7 +28,7 @@
 | 到达流分裂合并特性与随机插入（检验）悖论 | Ch6 | Untested | - | - |
 | 离散时间马尔可夫链、状态扩维与 C–K 方程 | Ch7 | Untested | - | - |
 | 状态分类（常返/非常返、周期/非周期）与链拓扑分解 | Ch7 | Untested | - | - |
-| 稳态收敛定理、长期频率与连续时间链 $\pi_j \neq \bar{\pi}_j$ 辨析 | Ch7 | Untested | - | - |
+| 稳态收敛定理、长期频率与连续时间链 $\pi_j \neq \bar{\pi} _ j$ 辨析 | Ch7 | Untested | - | - |
 | 贝叶斯参数随机化范式与正态–正态 / 贝塔–二项共轭更新 | Ch8 | Untested | - | - |
 | 最大后验准则（MAP）与最小均方估计（LMS）的误差正交性 | Ch8 | Untested | - | - |
 | 线性最小均方估计（LLMS）与联合正态三合一（MAP=LMS=LLMS） | Ch8 | Untested | - | - |
@@ -57,7 +57,7 @@
 | 借分裂合并直出随机个数和分布模型（四类组合） | Ch6 | Untested | - | - |
 | 马尔可夫链全局平衡方程与生灭过程局部平衡求解法 | Ch7 | Untested | - | - |
 | 一步条件化线性方程组求吸收概率与吸收期望时间法 | Ch7 | Untested | - | - |
-| 改造吸收态求平均首访时间 $t_i$ 与回访时间 $t_s^* = 1/\pi_s$ 法 | Ch7 | Untested | - | - |
+| 改造吸收态求平均首访时间 $t_i$ 与回访时间 $t_s^{\ast} = 1/\pi_s$ 法 | Ch7 | Untested | - | - |
 | CTMC 转移速率图建模与 $\delta$ 离散化近似法 | Ch7 | Untested | - | - |
 | 正态序贯递推贝叶斯与朴素贝叶斯分类模型 | Ch8 | Untested | - | - |
 | MAP 匹配滤波器与多参数解耦 LMS 计算法 | Ch8 | Untested | - | - |
