@@ -30,7 +30,7 @@
 - `Guided` — 已完成预习导读，准备精读
 - `Reading` — 正在阅读
 - `Ingested` — 已完成知识汇编，待苏格拉底测验
-- `Mastered` — 已通过苏格拉底掌握度检验（单题 $\ge 3/4$ 且总分 $\ge 80\%$）+ 独立实践任务
+- `Mastered` — 已通过苏格拉底掌握度检验（单题 $\ge 3/4$ 且总分 $\ge 80$%）+ 独立实践任务
 - `Needs Review` — 测验未通过或薄弱项待复测
 
 ## Current Position
